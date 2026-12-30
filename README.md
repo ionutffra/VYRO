@@ -5,7 +5,7 @@
 
 **Building software. Creating experiences. Developing ideas.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-nicusorfrancu98--boop-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nicusorfrancu98-boop)
+[![GitHub](https://img.shields.io/badge/GitHub-ionutffra-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ionutffra)
 [![Website](https://img.shields.io/badge/Website-vyro.devs.surf-BB252B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vyro.devs.surf)
 
 </div>
@@ -85,9 +85,9 @@ A collection of my projects, experiments, and ongoing development work.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nicusorfrancu98-boop&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E04B50&icon_color=E04B50&text_color=C9D1D9&ring_color=E04B50" alt="GitHub Statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ionutffra&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E04B50&icon_color=E04B50&text_color=C9D1D9&ring_color=E04B50" alt="GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicusorfrancu98-boop&layout=compact&hide_border=true&bg_color=0D1117&title_color=E04B50&text_color=C9D1D9" alt="Most Used Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ionutffra&layout=compact&hide_border=true&bg_color=0D1117&title_color=E04B50&text_color=C9D1D9" alt="Most Used Languages" />
 
 </div>
 
